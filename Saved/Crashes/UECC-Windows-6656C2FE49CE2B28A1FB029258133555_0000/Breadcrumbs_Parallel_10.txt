@@ -1,0 +1,10 @@
+Breadcrumbs 'Parallel'
+ - NoOcclusionPass
+ - Nanite::DrawGeometry
+ - Face 5
+ - Nanite Cubemap UEDPIE_0_MainMap1.RectLight56 128x128
+ - Cubemap UEDPIE_0_MainMap1.RectLight56 128^2
+ - ShadowDepths
+ - Scene
+ - FRDGBuilder::Execute
+ - Frame 50808
